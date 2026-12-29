@@ -1,0 +1,16 @@
+# raw logs and private data
+cowrie.json
+/attackers.json
+
+# source material for the malware table (reveals VM hostname, not needed published)
+screenshots/hash.png
+virustotal/
+
+# secrets
+*.pem
+
+# installed packages (huge, can be re-downloaded)
+node_modules/
+
+# dashboard build output
+dashboard/dist/
